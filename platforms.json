@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-14",
- "notes": "Consumer app plans (USD). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates approximate, per second of video. Checked 14 Nov 2026; confirm on each pricing page.",
+ "updated": "2026-11-17",
+ "notes": "Consumer app plans (USD, US prices). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates per second of video; \"(est.)\" = derived, not published. Checked 17 Nov 2026 on each pricing page; Hailuo plans could not be re-checked (page needs sign-in).",
  "platforms": [
   {
    "id": "higgsfield",
@@ -61,20 +61,18 @@
    "plans": [
     {
      "name": "Starter",
-     "price": 19,
-     "credits": 270
+     "price": 15,
+     "credits": 200
     },
     {
      "name": "Plus",
-     "price": 59,
-     "credits": 1200,
-     "annual": 47
+     "price": 49,
+     "credits": 1000
     },
     {
      "name": "Ultra",
      "price": 129,
-     "credits": 3000,
-     "annual": 99
+     "credits": 3000
     }
    ],
    "checked": "2026-11-14"
@@ -125,6 +123,13 @@
      "audio": true,
      "q": 4,
      "minPlan": 0
+    },
+    {
+     "name": "Kling 4.0 · 1080p (est.)",
+     "cps": 15,
+     "audio": true,
+     "q": 5,
+     "minPlan": 0
     }
    ],
    "plans": [
@@ -144,17 +149,17 @@
     },
     {
      "name": "Premier",
-     "price": 80.96,
-     "credits": 8000,
-     "annual": 60.72,
-     "promo": 64.99
+     "price": 181.99,
+     "credits": 18000,
+     "annual": 136.67,
+     "promo": 144.99
     },
     {
-     "name": "Ultra",
-     "price": 159.99,
-     "credits": 26000,
-     "annual": 119.17,
-     "promo": 127.99
+     "name": "Ultra+",
+     "price": 544.99,
+     "credits": 57000,
+     "annual": 408.58,
+     "promo": 432.99
     }
    ],
    "checked": "2026-11-14"
@@ -218,7 +223,8 @@
     {
      "name": "Google AI Pro",
      "price": 19.99,
-     "credits": 1000
+     "credits": 1000,
+     "annual": 16.67
     },
     {
      "name": "Google AI Ultra",
@@ -274,6 +280,13 @@
      "audio": false,
      "q": 4,
      "minPlan": 0
+    },
+    {
+     "name": "Kling 4.0 · 1080p",
+     "cps": 23.6,
+     "audio": true,
+     "q": 5,
+     "minPlan": 0
     }
    ],
    "plans": [
@@ -325,16 +338,23 @@
    },
    "models": [
     {
-     "name": "Ray3 · Draft",
-     "cps": 12,
+     "name": "Ray3.2 · 720p",
+     "cps": 20,
      "audio": false,
      "q": 3,
      "minPlan": 0
     },
     {
-     "name": "Ray3 · 1080p",
-     "cps": 66,
+     "name": "Ray3.2 · 1080p",
+     "cps": 80,
      "audio": false,
+     "q": 5,
+     "minPlan": 0
+    },
+    {
+     "name": "Kling 4.0 · 1080p",
+     "cps": 79,
+     "audio": true,
      "q": 5,
      "minPlan": 0
     }
@@ -345,6 +365,18 @@
      "price": 30,
      "credits": 10000,
      "annual": 25
+    },
+    {
+     "name": "Pro",
+     "price": 90,
+     "credits": 40000,
+     "annual": 75
+    },
+    {
+     "name": "Ultra",
+     "price": 300,
+     "credits": 150000,
+     "annual": 250
     }
    ],
    "checked": "2026-11-14"
@@ -387,6 +419,13 @@
      "cps": 8.4,
      "audio": false,
      "q": 4,
+     "minPlan": 0
+    },
+    {
+     "name": "MiniMax H3 · 2K",
+     "cps": 12,
+     "audio": true,
+     "q": 5,
      "minPlan": 0
     }
    ],

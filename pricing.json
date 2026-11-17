@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-14",
+ "updated": "2026-11-17",
  "currency": "USD",
- "notes": "List API prices per second of generated video (video) and per image (image). Sources: Google Gemini API, Kling, Runway, Luma, MiniMax official pages and public price indexes (Oct-Nov 2026). Some rows are reseller prices where no official rate is published. Sora 2 excluded: API retired Sep 24, 2026.",
+ "notes": "List API prices per second of generated video (video) and per image (image). Sources: Google Gemini API, Kling, Runway, Luma, MiniMax official pages and public price indexes (checked 17 Nov 2026, US prices). Some rows are reseller prices where no official rate is published. Sora 2 excluded: API retired Sep 24, 2026.",
  "defaults": {
   "videoAttempts": 3,
   "imageAttempts": 2,
@@ -51,11 +51,11 @@
    "vendor": "Kuaishou",
    "res": "1080p",
    "price": 0.112,
-   "priceAudio": 0.14,
+   "priceAudio": 0.168,
    "minClip": 3,
    "maxClip": 15,
    "quality": 4,
-   "source": "Kling API (1 unit = $0.14)"
+   "source": "Kling API: 0.8 units/s, 1.2 with audio, 1 unit = $0.14"
   },
   {
    "id": "kling30std",
@@ -63,11 +63,35 @@
    "vendor": "Kuaishou",
    "res": "720p",
    "price": 0.084,
-   "priceAudio": 0.112,
+   "priceAudio": 0.126,
    "minClip": 3,
    "maxClip": 15,
    "quality": 3,
-   "source": "Kling API (1 unit = $0.14)"
+   "source": "Kling API: 0.6 units/s, 0.9 with audio, 1 unit = $0.14"
+  },
+  {
+   "id": "kling40",
+   "name": "Kling 4.0",
+   "vendor": "Kuaishou",
+   "res": "1080p",
+   "price": 0.235,
+   "priceAudio": 0.235,
+   "minClip": 3,
+   "maxClip": 30,
+   "quality": 5,
+   "source": "Kling API: 1.5 units/s at 1080p, flagship unit $0.157 (list)"
+  },
+  {
+   "id": "kling40flash",
+   "name": "Kling 4.0 Flash",
+   "vendor": "Kuaishou",
+   "res": "720p",
+   "price": 0.094,
+   "priceAudio": 0.094,
+   "minClip": 3,
+   "maxClip": 30,
+   "quality": 4,
+   "source": "Kling API: 0.6 units/s at 720p, flagship unit $0.157 (list)"
   },
   {
    "id": "runway45",
