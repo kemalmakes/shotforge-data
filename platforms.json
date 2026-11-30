@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-17",
- "notes": "Consumer app plans (USD, US prices). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates per second of video; \"(est.)\" = derived, not published. Checked 17 Nov 2026 on each pricing page; Hailuo plans could not be re-checked (page needs sign-in).",
+ "updated": "2026-11-30",
+ "notes": "Consumer app plans (USD, US prices). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates per second of video; \"(est.)\" = derived, not published. Checked 30 Nov 2026 on the official pages that could be read (Google, Luma, Runway credit rates); Higgsfield, Kling, Runway plans and Hailuo plans could not be re-checked and keep earlier values.",
  "platforms": [
   {
    "id": "higgsfield",
@@ -283,7 +283,7 @@
     },
     {
      "name": "Kling 4.0 · 1080p",
-     "cps": 23.6,
+     "cps": 24,
      "audio": true,
      "q": 5,
      "minPlan": 0
