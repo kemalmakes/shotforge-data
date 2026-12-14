@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-30",
- "notes": "Consumer app plans (USD, US prices). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates per second of video; \"(est.)\" = derived, not published. Checked 30 Nov 2026 on the official pages that could be read (Google, Luma, Runway credit rates); Higgsfield, Kling, Runway plans and Hailuo plans could not be re-checked and keep earlier values.",
+ "updated": "2026-12-14",
+ "notes": "Consumer app plans (USD, US prices). price = regular monthly price; annual = per-month price when billed yearly; promo = first-month offer (shown, not used in estimates). Credit rates per second of video; \"(est.)\" = derived, not published. Checked 14 Dec 2026 on the official pages that could be read (Higgsfield, Google, Runway, Luma, Hailuo plans); Kling plans and most per-model credit rates could not be re-checked and keep earlier values.",
  "platforms": [
   {
    "id": "higgsfield",
@@ -61,13 +61,13 @@
    "plans": [
     {
      "name": "Starter",
-     "price": 15,
-     "credits": 200
+     "price": 19,
+     "credits": 270
     },
     {
      "name": "Plus",
-     "price": 49,
-     "credits": 1000
+     "price": 59,
+     "credits": 1200
     },
     {
      "name": "Ultra",
@@ -75,7 +75,7 @@
      "credits": 3000
     }
    ],
-   "checked": "2026-11-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "kling",
@@ -239,7 +239,7 @@
      "ultra": true
     }
    ],
-   "checked": "2026-11-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "runway",
@@ -309,7 +309,7 @@
      "annual": 76
     }
    ],
-   "checked": "2026-11-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "luma",
@@ -379,7 +379,7 @@
      "annual": 250
     }
    ],
-   "checked": "2026-11-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "hailuo",
@@ -455,7 +455,7 @@
      "credits": 20000
     }
    ],
-   "checked": "2026-11-14"
+   "checked": "2026-12-14"
   }
  ]
 }
